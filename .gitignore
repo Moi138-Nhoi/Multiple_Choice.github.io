@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local / private testbank files
+*.pdf
+*.docx
+.test_parser_tmp.mjs
+
+# Environment & Editor
+.env
+.env.*
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.log
